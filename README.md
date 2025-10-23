@@ -1,2 +1,2 @@
-# research-example-project
+# 個別の研究プロジェクト
 React向けの色んな研究するためのプロジェクト
